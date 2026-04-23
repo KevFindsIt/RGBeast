@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RGBEAST Computers</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="logo">RGBEAST</div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/builds">Our Builds</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Custom PCs Built Around You</h1>
+    <p>Precision-built systems designed for performance, reliability, and style.</p>
+    <a href="/builds" class="btn">View Our Builds</a>
+  </div>
+
+  <img src="/images/hero.jpg" class="hero-img">
+</section>
+
+<!-- BUILDS -->
+<section class="section">
+  <h2>Recent Builds</h2>
+  <p>Real systems. Built for real customers.</p>
+
+  <div class="grid">
+    <img src="/images/build1.jpg">
+    <img src="/images/build2.jpg">
+    <img src="/images/build3.jpg">
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="split">
+  <div>
+    <h3>Before</h3>
+    <img src="/images/build3.jpg">
+  </div>
+  <div>
+    <h3>After</h3>
+    <img src="/images/build2.jpg">
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="light">
+  <h2>Why Customers Choose Us</h2>
+
+  <div class="features">
+    <div>⭐ 5-Star Rated</div>
+    <div>⚡ Built in Days, Not Weeks</div>
+    <div>🛠 Premium Components</div>
+    <div>🎧 Real Support</div>
+  </div>
+</section>
+
+<!-- FINANCING -->
+<section class="section">
+  <h2>Flexible Payment Options</h2>
+
+  <p><strong>WE CAN FINANCE YOUR NEXT BUILD!</strong><br>
+  No credit needed. Apply in minutes. Pay in up to 3 months with no interest, or extend to 12 months.</p>
+
+  <p><strong>WE TAKE TRADE INS!</strong><br>
+  Trade your current PC toward something better.</p>
+
+  <p><strong>QUALITY GUARANTEED</strong><br>
+  Every build is assembled like it’s our own.</p>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Let’s Build Something Epic</h2>
+  <a href="/contact" class="btn">Get a Quote</a>
+</section>
+
+<footer>
+  <p>© 2026 RGBEAST Computers</p>
+</footer>
+
+</body>
+</html>
+
+<section class="section">
+  <h1>Our Builds</h1>
+  <p>Every system you see here was built by us.</p>
+
+  <div class="grid">
+    <img src="/images/build1.jpg">
+    <img src="/images/build2.jpg">
+    <img src="/images/build3.jpg">
+    <img src="/images/hero.jpg">
+  </div>
+</section>
+
+<section class="section">
+  <h1>About RGBEAST</h1>
+
+  <p>
+    We specialize in high-performance custom PCs built with precision and care.
+    Every system is crafted for reliability, performance, and clean design.
+  </p>
+
+  <img src="/images/build1.jpg" class="full-img">
+</section>
+
+<section class="section">
+  <h1>Contact Us</h1>
+
+  <img src="/images/contact.jpg" class="full-img">
+
+  <p>Ready to upgrade your system?</p>
+  <p>Message us on Facebook or call today to get started.</p>
+
+  <a href="https://facebook.com" class="btn">Message Us</a>
+</section>
+
+
+
+
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111318;
+  color: #e6e8eb;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #1b1f27;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  gap: 40px;
+}
+
+.hero-img {
+  width: 500px;
+  border-radius: 12px;
+}
+
+.section {
+  padding: 60px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.split {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+}
+
+.light {
+  background: #f5f7fa;
+  color: #111;
+  padding: 60px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.btn {
+  background: linear-gradient(90deg, #00f0ff, #7a5cff, #ff4ecd);
+  padding: 12px 24px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+}
+
+.cta {
+  text-align: center;
+  padding: 80px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1b1f27;
+}
